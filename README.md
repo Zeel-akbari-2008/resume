@@ -2,12 +2,12 @@
 
 *🎓 First-Year Information Technology Student*  
 📍 Junagadh, Gujarat  
-📧 akbarizeel2008@gmail.com | 📱 xyz
+📧 akbarizeel2008@gmail.com | 📱 6351555232
 
 ---
 
 ## 🎯 Objective
-Motivated and enthusiastic first-year IT student at DDU College with a passion for software development and coding. Eager to learn and contribute to innovative tech projects.
+A highly motivated first-year IT student at DDU College with a passion for software development and coding.eager to contribute to innovative projects while continuously learning.
 
 ---
 
@@ -21,9 +21,9 @@ Junagadh, Gujarat
 ---
 
 ## 💻 Skills
-- Programming: C, Python (Beginner)
+- Programming: C (basic programming)
 - Tools: Git, VS Code
-- Interests: Web Development, App Development, Open Source
+- Interests: Web Development, App Development,open source
 
 ---
 
@@ -41,8 +41,8 @@ Learning and building small projects to strengthen foundational skills in progra
 ---
 
 ## 📫 Contact
-- *Email*: [akbarizeel2008@gmail.com](mailto:akbarizeel2008@gmail.com)
-- *Location*: Junagadh
-- *Phone*: xyz
+- *Email*: [akbarizeel2008@gmail.com]
+- *Location*: Junagadh,gujarat
+- *Phone*: 6351555232
 
 ---
