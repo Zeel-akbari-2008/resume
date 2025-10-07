@@ -22,7 +22,7 @@ Junagadh, Gujarat
 
 ## 💻 Skills
 - Programming: C (basic programming)
-- Tools: Git, VS Code
+- Tools: Git , VS Code
 - Interests: Web Development, App Development,open source
 
 ---
